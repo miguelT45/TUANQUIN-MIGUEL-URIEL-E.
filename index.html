@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume: Miguel Uriel E. Tuanquin</title>
+    <style>
+        /* Basic Reset and Variables */
+        :root {
+            --primary-color: #004d40; /* Dark Teal */
+            --secondary-color: #e0f2f1; /* Light Cyan/Mint */
+            --text-color: #333;
+            --link-hover: #00796b;
+            --font-serif: 'Times New Roman', serif;
+            --font-sans: Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: var(--text-color);
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--primary-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        nav {
+            background: var(--secondary-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-menu li a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu li a:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding-top: 20px; /* Space for sticky header */
+        }
+
+        h2 {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 5px;
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        /* Section Specific Styles */
+        #education .coursework {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        #skills ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        #skills ul li {
+            background: var(--secondary-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            flex: 1 1 calc(33% - 15px); /* Responsive layout for skills */
+            box-sizing: border-box;
+            min-width: 250px;
+        }
+        
+        #documents .document-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        #documents .document-links li {
+            margin-bottom: 10px;
+        }
+        
+        #documents .document-links li a {
+            display: inline-block;
+            padding: 10px 15px;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        #documents .document-links li a:hover {
+            background-color: var(--link-hover);
+        }
+
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                flex-direction: column;
+            }
+
+            .nav-menu li a {
+                text-align: center;
+            }
+
+            #skills ul li {
+                flex: 1 1 100%;
+            }
+
+            .container {
+                margin: 10px;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Miguel Uriel E. Tuanquin</h1>
+        <h2>First-Year Medical Technology Student</h2>
+        <div class="contact-info">
+            <a href="tel:09674603043">0967 460 3043</a> | 
+            <a href="mailto:migueltuanquin@gmail.com">migueltuanquin@gmail
